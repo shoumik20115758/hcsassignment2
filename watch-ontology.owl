@@ -1,0 +1,376 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology/"
+     xml:base="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:watch-ontology="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#"
+     xmlns:untitled-ontology-6="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasBrand -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasBrand">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasComplication -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasComplication">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasMaterial -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasMaterial">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Material"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasMovement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasMovement">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Movement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#hasStrapType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#hasStrapType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasCaseDiameterMM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasCaseDiameterMM">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasModelName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasModelName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasPriceEUR -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasPriceEUR">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasWaterResistanceM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasWaterResistanceM">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#AutomaticMovement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#AutomaticMovement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Movement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#QuartzMovement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand"/>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication"/>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#DiverWatch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#DiverWatch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#DressWatch"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Material -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Material"/>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Movement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Movement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#QuartzMovement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#QuartzMovement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Movement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#hasBrand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#DressWatch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#DressWatch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#SportsWatch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#SportsWatch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Watch"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#automatic_movement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#automatic_movement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#AutomaticMovement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#date -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#date">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#day -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#day">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#gmt -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#gmt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Complication"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#omega -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#omega">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#quartz_movement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#quartz_movement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#QuartzMovement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#rolex -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#rolex">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Brand"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#seamaster -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#seamaster">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#DiverWatch"/>
+        <untitled-ontology-6:hasBrand rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#omega"/>
+        <untitled-ontology-6:hasComplication rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#day"/>
+        <untitled-ontology-6:hasMaterial rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#stainless_steel"/>
+        <untitled-ontology-6:hasMovement rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#automatic_movement"/>
+        <watch-ontology:hasStrapType rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#rubber_strap"/>
+        <untitled-ontology-6:hasCaseDiameterMM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.5</untitled-ontology-6:hasCaseDiameterMM>
+        <untitled-ontology-6:hasModelName>210.30.42.20.01.001</untitled-ontology-6:hasModelName>
+        <untitled-ontology-6:hasPriceEUR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6500</untitled-ontology-6:hasPriceEUR>
+        <untitled-ontology-6:hasWaterResistanceM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">300</untitled-ontology-6:hasWaterResistanceM>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#stainless_steel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#stainless_steel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#Material"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#submariner -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#submariner">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#DiverWatch"/>
+        <untitled-ontology-6:hasBrand rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#rolex"/>
+        <untitled-ontology-6:hasComplication rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#date"/>
+        <untitled-ontology-6:hasMaterial rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#stainless_steel"/>
+        <untitled-ontology-6:hasMovement rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#automatic_movement"/>
+        <watch-ontology:hasStrapType rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#bracelet"/>
+        <untitled-ontology-6:hasCaseDiameterMM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.5</untitled-ontology-6:hasCaseDiameterMM>
+        <untitled-ontology-6:hasModelName>126610LN</untitled-ontology-6:hasModelName>
+        <untitled-ontology-6:hasPriceEUR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9500</untitled-ontology-6:hasPriceEUR>
+        <untitled-ontology-6:hasWaterResistanceM rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</untitled-ontology-6:hasWaterResistanceM>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#bracelet -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#bracelet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#datejust -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#datejust">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#DressWatch"/>
+        <untitled-ontology-6:hasBrand rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#rolex"/>
+        <untitled-ontology-6:hasComplication rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#date"/>
+        <untitled-ontology-6:hasMaterial rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#stainless_steel"/>
+        <untitled-ontology-6:hasMovement rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/1/untitled-ontology-6#automatic_movement"/>
+        <watch-ontology:hasStrapType rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#bracelet"/>
+        <untitled-ontology-6:hasCaseDiameterMM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">41</untitled-ontology-6:hasCaseDiameterMM>
+        <untitled-ontology-6:hasModelName rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12115637</untitled-ontology-6:hasModelName>
+        <untitled-ontology-6:hasPriceEUR rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14500</untitled-ontology-6:hasPriceEUR>
+        <untitled-ontology-6:hasWaterResistanceM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200</untitled-ontology-6:hasWaterResistanceM>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#leather_strap -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#leather_strap">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#rubber_strap -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#rubber_strap">
+        <rdf:type rdf:resource="http://www.semanticweb.org/shoumik/ontologies/2026/watch-ontology#StrapType"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
